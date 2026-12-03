@@ -216,7 +216,7 @@ test('recognizes explicit user takeover events', () => {
     );
     assert.equal(shouldCancelAutoTrigger(inputEvent('#username')), true);
     assert.equal(shouldCancelAutoTrigger(inputEvent('#password')), true);
-    assert.equal(shouldCancelAutoTrigger(inputEvent('#verify_code')), true);
+    assert.equal(shouldCancelAutoTrigger(inputEvent('input#verify_code')), true);
     assert.equal(
         shouldCancelAutoTrigger(clickEvent('.c-login__container__form__btn')),
         true

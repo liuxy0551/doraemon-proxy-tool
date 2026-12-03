@@ -1,8 +1,9 @@
 (async function () {
+    // UIC 5.2 会把验证码字段 ID 挂在外层容器上，只选择实际的输入框
     const CAPTCHA_INPUT_SELECTOR = [
-        '#verify_code',
-        '#verifyCode',
-        '#captcha',
+        'input#verify_code',
+        'input#verifyCode',
+        'input#captcha',
         'input[name="verify_code"]',
         'input[name="verifyCode"]',
         'input[name="captcha"]',
