@@ -1,0 +1,21 @@
+src/pages/Content/devops-login.js
+  s_e27a74ab4643e3::t_c07beb651c1fd0 2,4-6
+test/devops-login-auto-trigger.test.js
+  s_e27a74ab4643e3::t_c07beb651c1fd0 219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3cad123e191945acc430f933bdb82eb258002f1b",
+  "prompts": {},
+  "sessions": {
+    "s_e27a74ab4643e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2399e-567f-7672-b762-eb1b7fc50a70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liuyi <liuyi@dtstack.com>"
+    }
+  }
+}
